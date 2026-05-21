@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <title>Third Thumb Reproduction (Software Sim)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Sixth-Finger Reproduction</h1>
+    <p class="sub">
+      Based on: Kieliba, Clode, Maimon-Mor, Makin,
+      <em>"Robotic hand augmentation drives changes in neural body representation"</em>,
+      Science Robotics 6 (54), eabd7935, 2021.
+    </p>
+  </header>
+
+  <section id="stage">
+    <video class="input_video" playsinline></video>
+    <canvas id="output" width="1280" height="720"></canvas>
+    <div id="hud">
+      <div>Right index flexion: <span id="flexion">0.00</span></div>
+      <div>Grabbed objects: <span id="grabbed">0</span></div>
+      <div id="status">Click Start to enable camera</div>
+    </div>
+    <button id="start">Start</button>
+  </section>
+
+  <section id="instructions">
+    <h2>How to use</h2>
+    <ol>
+      <li><strong>Left hand</strong> (palm to camera) → a magenta <strong>6th finger</strong> appears on the radial (thumb) side.</li>
+      <li><strong>Right index finger</strong> flexion → drives the 6th finger curl (the cross-body control essence of the Third Thumb study).</li>
+      <li><strong>Grab balls</strong>: pinch with the 6th fingertip and the nearest natural fingertip (thumb / index / middle / ring / pinky).</li>
+      <li><strong>Drum pads</strong> at the bottom: tap with any fingertip — natural or the 6th — to play notes. With 6 fingers per hand you can hit 6 pads simultaneously.</li>
+    </ol>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js" crossorigin="anonymous"></script>
+  <script src="main.js"></script>
+</body>
+</html>
